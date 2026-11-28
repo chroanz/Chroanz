@@ -4,19 +4,17 @@
   "language_window_days": 365,
   "code_bytes_by_language": {
     "Python": 550769,
-    "PHP": 345246,
-    "JavaScript": 9440,
     "Lua": 7991,
     "Java": 78549,
     "Go": 273591,
     "Vue": 67919,
     "TypeScript": 279566,
     "Shell": 15034,
+    "JavaScript": 8656,
     "PLpgSQL": 4573
   },
   "commits_by_language": {
     "Python": 21,
-    "PHP": 1,
     "Lua": 1,
     "Java": 20,
     "Go": 6,
