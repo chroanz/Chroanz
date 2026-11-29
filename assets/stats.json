@@ -3,7 +3,7 @@
   "since": 2022,
   "language_window_days": 365,
   "code_bytes_by_language": {
-    "Python": 550769,
+    "Python": 576524,
     "Lua": 7991,
     "Java": 78549,
     "Go": 273591,
@@ -19,12 +19,12 @@
     "Java": 20,
     "Go": 6,
     "PLpgSQL": 1,
-    "HTML": 2,
+    "HTML": 3,
     "TypeScript": 4
   },
   "commits_by_language_all_time": {
     "Python": 94,
-    "HTML": 13,
+    "HTML": 14,
     "JavaScript": 7,
     "CSS": 17,
     "PHP": 107,
@@ -37,8 +37,8 @@
     "Java": 20,
     "PLpgSQL": 1
   },
-  "total_commits": 353,
-  "repos": 56,
+  "total_commits": 354,
+  "repos": 57,
   "pull_requests": 37,
-  "contributions_last_year": 107
+  "contributions_last_year": 109
 }
