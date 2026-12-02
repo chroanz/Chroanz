@@ -19,12 +19,12 @@
     "Java": 20,
     "Go": 6,
     "PLpgSQL": 1,
-    "HTML": 3,
+    "HTML": 5,
     "TypeScript": 4
   },
   "commits_by_language_all_time": {
     "Python": 94,
-    "HTML": 14,
+    "HTML": 16,
     "JavaScript": 7,
     "CSS": 17,
     "PHP": 107,
@@ -37,8 +37,8 @@
     "Java": 20,
     "PLpgSQL": 1
   },
-  "total_commits": 354,
-  "repos": 57,
+  "total_commits": 356,
+  "repos": 58,
   "pull_requests": 37,
-  "contributions_last_year": 108
+  "contributions_last_year": 111
 }

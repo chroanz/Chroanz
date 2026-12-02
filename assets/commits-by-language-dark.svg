@@ -45,5 +45,5 @@
   <rect x="116" y="272" width="299" height="14" rx="4" fill="#21262d"/>
   <rect x="116" y="272" width="7" height="14" rx="4" fill="#8B949E" class="bar" style="animation-delay: 0.56s"/>
   <text x="471" y="283" class="value" text-anchor="end">1.0%</text>
-  <text x="24" y="318" class="muted">Code size in repos I committed to in the last 12 months · updated Nov 2026</text>
+  <text x="24" y="318" class="muted">Code size in repos I committed to in the last 12 months · updated Dec 2026</text>
 </svg>
